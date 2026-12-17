@@ -5,6 +5,7 @@
   "description": "RSR Technologies - AI-Powered CA Client Support & Advisory Assistant (React + Express + MongoDB)",
   "scripts": {
     "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
     "seed": "npm run seed --prefix server",
     "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
     "start": "npm start --prefix server"
