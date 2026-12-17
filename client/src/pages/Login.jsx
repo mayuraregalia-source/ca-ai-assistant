@@ -21,19 +21,14 @@ export default function Login({ onSignIn }) {
 
   return (
     <div className="login">
-      <section className="login-pitch">
-        <p className="brand">RSR Technologies</p>
-        <p className="tagline">Enterprise AI &amp; Agentic AI Solutions · Build. Automate. Integrate. Scale.</p>
-        <h1>AI-Powered Client Support &amp; Practice Management for CA Firms</h1>
-        <p>Save 40–60% team effort with 24/7 Web &amp; WhatsApp support, RAG-grounded firm knowledge, intelligent invoice extraction, automated compliance workflows, and TallyPrime/ERP integration.</p>
-        <ul className="pitch-list">
-          <li>AI Client Support Agent (Web &amp; WhatsApp)</li>
-          <li>AI Document Intelligence &amp; Tally XML Export</li>
-          <li>Firm Knowledge AI (RAG + Human Escalation)</li>
-          <li>Workflow Automation &amp; Enterprise SaaS Dashboard</li>
-        </ul>
-      </section>
       <section className="login-card">
+        <div className="login-head">
+          <div className="brand-crest">RSR</div>
+          <div>
+            <p className="brand">RSR Technologies</p>
+            <p className="firm">CA Client Support &amp; Practice Management</p>
+          </div>
+        </div>
         <h2>{mode === 'login' ? 'Sign in' : 'Create client account'}</h2>
         <form onSubmit={submit}>
           {mode === 'register' && (<>
