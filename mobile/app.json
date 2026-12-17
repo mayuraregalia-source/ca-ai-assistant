@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "RSR CA Assistant",
+    "slug": "rsr-ca-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.rsrtechnologies.caassistant",
+      "adaptiveIcon": {
+        "backgroundColor": "#5C111D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2fc71aac-5e63-4b98-8655-bdadae33d1b9"
+      }
+    },
+    "owner": "vishwabhai"
+  }
+}
