@@ -48,12 +48,6 @@ export default function Login({ onSignIn }) {
         <button className="link" onClick={() => setMode(mode === 'login' ? 'register' : 'login')}>
           {mode === 'login' ? 'New client? Create an account' : 'Have an account? Sign in'}
         </button>
-        <div className="demo">
-          <p>Demo accounts</p>
-          <button className="btn" onClick={() => submit(null, { email: 'client@carsr.com', password: 'Client@123' })}>Open as client</button>
-          <button className="btn" onClick={() => submit(null, { email: 'admin@carsr.com', password: 'Admin@123' })}>Open as CA admin</button>
-          <button className="btn" onClick={() => submit(null, { email: 'staff@carsr.com', password: 'Staff@123' })}>Open as staff</button>
-        </div>
       </section>
     </div>
   );

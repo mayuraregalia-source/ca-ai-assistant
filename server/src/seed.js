@@ -26,16 +26,16 @@ async function seed({ force = false } = {}) {
 
   if (!(await User.countDocuments())) {
     const hash = (p) => bcrypt.hashSync(p, 10);
-    const admin = await User.create({ name: 'CA Meera Iyer', email: 'admin@carsr.com', password: hash('Admin@123'), role: 'admin', company: 'Iyer & Associates, Chartered Accountants' });
+    const admin = await User.create({ name: 'CA Meera Iyer', email: 'admin@rsrtechnologies.in', password: hash('APjgUSqo!9'), role: 'admin', company: 'Iyer & Associates, Chartered Accountants' });
     await User.insertMany([
-      { name: 'Rohit Kumar', email: 'staff@carsr.com', password: hash('Staff@123'), role: 'staff', company: 'Iyer & Associates, Chartered Accountants' },
-      { name: 'Divya S', email: 'divya@carsr.com', password: hash('Staff@123'), role: 'staff', company: 'Iyer & Associates, Chartered Accountants' },
+      { name: 'Rohit Kumar', email: 'staff@rsrtechnologies.in', password: hash('r5F0szrH!9'), role: 'staff', company: 'Iyer & Associates, Chartered Accountants' },
+      { name: 'Divya S', email: 'divya@rsrtechnologies.in', password: hash('r5F0szrH!9'), role: 'staff', company: 'Iyer & Associates, Chartered Accountants' },
     ]);
     const clients = await User.insertMany([
-      { name: 'Arjun Mehta', email: 'client@carsr.com', password: hash('Client@123'), company: 'Sunrise Traders', phone: '+91 98450 11122', gstin: '29AAACB2894G1ZJ', pan: 'AAACB2894G', onboardedAt: daysAgo(40) },
-      { name: 'Priya Nair', email: 'priya@bluelotus.in', password: hash('Client@123'), company: 'Blue Lotus Exports', phone: '+91 98860 22233', gstin: '29AABCT1332L1ZA', onboardedAt: daysAgo(31) },
-      { name: 'Karthik Rao', email: 'karthik@rao-clinic.in', password: hash('Client@123'), company: 'Rao Diagnostics', phone: '+91 90080 44556', onboardedAt: daysAgo(18) },
-      { name: 'Sana Sheikh', email: 'sana@craftcorner.in', password: hash('Client@123'), company: 'Craft Corner LLP', phone: '+91 99001 77889', onboardedAt: daysAgo(9) },
+      { name: 'Arjun Mehta', email: 'client@rsrtechnologies.in', password: hash('vDQnVURL!9'), company: 'Sunrise Traders', phone: '+91 98450 11122', gstin: '29AAACB2894G1ZJ', pan: 'AAACB2894G', onboardedAt: daysAgo(40) },
+      { name: 'Priya Nair', email: 'priya@bluelotus.in', password: hash('vDQnVURL!9'), company: 'Blue Lotus Exports', phone: '+91 98860 22233', gstin: '29AABCT1332L1ZA', onboardedAt: daysAgo(31) },
+      { name: 'Karthik Rao', email: 'karthik@rao-clinic.in', password: hash('vDQnVURL!9'), company: 'Rao Diagnostics', phone: '+91 90080 44556', onboardedAt: daysAgo(18) },
+      { name: 'Sana Sheikh', email: 'sana@craftcorner.in', password: hash('vDQnVURL!9'), company: 'Craft Corner LLP', phone: '+91 99001 77889', onboardedAt: daysAgo(9) },
     ]);
 
     const [arjun, priya, karthik, sana] = clients;
@@ -87,7 +87,7 @@ async function seed({ force = false } = {}) {
       { user: arjun._id, kind: 'reply', title: 'Your CA replied to your question', body: 'We checked the portal: the refund application had a missing bank validation...' },
     ]);
 
-    console.log('Seeded demo data. Admin: admin@carsr.com / Admin@123 | Staff: staff@carsr.com / Staff@123 | Client: client@carsr.com / Client@123');
+    console.log('Seeded initial CA practice data.');
   }
 
   if (!(await Firm.countDocuments())) {
@@ -95,7 +95,7 @@ async function seed({ force = false } = {}) {
       name: 'Iyer & Associates, Chartered Accountants',
       slug: 'iyer-associates',
       partnerName: 'CA Meera Iyer',
-      email: 'admin@carsr.com',
+      email: 'admin@rsrtechnologies.in',
       phone: '+91 98450 10001',
       city: 'Bengaluru',
       gstin: '29AABCI1234F1Z5',
@@ -117,7 +117,7 @@ async function seed({ force = false } = {}) {
     });
     await User.updateMany({ firm: { $exists: false } }, { $set: { firm: primaryFirm._id } });
 
-    const arjun = await User.findOne({ email: 'client@carsr.com' });
+    const arjun = await User.findOne({ email: 'client@rsrtechnologies.in' });
     const priya = await User.findOne({ email: 'priya@bluelotus.in' });
     if (arjun && priya) {
       await WhatsAppMessage.insertMany([
