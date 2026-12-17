@@ -1,0 +1,16 @@
+TAX INVOICE
+
+Invoice No: SP/0099
+Invoice Date: 05/12/2026
+
+From: Sharma Packaging Works
+GSTIN: 29AABCT1332L1ZB
+Bill To: Sunrise Traders
+GSTIN: 29AAACB2894G1ZJ
+
+HSN Code: 4819
+Taxable Value: 50000.00
+IGST @ 18%: 9000.00
+CGST @ 9%: 4500.00
+GST Rate: 18%
+Grand Total: Rs. 62000.00

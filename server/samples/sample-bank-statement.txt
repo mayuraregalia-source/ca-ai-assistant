@@ -1,0 +1,10 @@
+HDFC Bank - Statement of Account
+Bank Name: HDFC Bank Ltd
+Account Number: XXXX-XXXX-4821
+IFSC Code: HDFC0000142
+Statement Period: 01 Nov 2026 to 30 Nov 2026
+
+Opening Balance: Rs. 2,45,000.00
+Total Credits: Rs. 4,80,000.00
+Total Debits: Rs. 3,15,500.00
+Closing Balance: Rs. 4,09,500.00

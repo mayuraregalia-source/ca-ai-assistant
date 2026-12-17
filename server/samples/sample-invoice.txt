@@ -1,0 +1,25 @@
+TAX INVOICE
+
+Invoice No: INV/2026-27/0457
+Invoice Date: 12/12/2026
+
+From: Bharat Office Supplies Pvt Ltd
+GSTIN: 29AABCT1332L1ZA
+Address: 14, Residency Road, Bengaluru, Karnataka
+
+Bill To: Sunrise Traders
+GSTIN: 29AAACB2894G1ZJ
+Address: 22, Commercial Street, Bengaluru, Karnataka
+
+Description                      HSN     Qty   Rate      Amount
+Office chairs (ergonomic)        9401    20    5000.00   100000.00
+
+Taxable Value: 100000.00
+CGST @ 9%: 9000.00
+SGST @ 9%: 9000.00
+GST Rate: 18%
+
+Grand Total: Rs. 118000.00
+Amount in words: One Lakh Eighteen Thousand Rupees Only
+
+HSN Code: 9401
